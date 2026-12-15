@@ -1,4 +1,5 @@
 # FinSQL
+App link- https://finsql.streamlit.app/
 
 FinSQL is a local MVP for turning natural-language questions about financial transactions into reviewable SQLite `SELECT` queries, running those queries through a restricted read-only path, and presenting the returned rows in a small Streamlit analytics dashboard.
 
